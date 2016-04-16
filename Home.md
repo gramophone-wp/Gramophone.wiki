@@ -13,8 +13,28 @@ The problem with many starter themes is that their developers impose design deci
 | Folder/File        | Description   |
 | -------------      |:-------------:|
 | **admin/**         | |
+| **admin/colors/bigbooty.css**         | |
+| **admin/admin/login.css**         | |
 | **config/**        | |
 | **formats/**       | |
 | **includes/**      | |
 | **meta/**          | |
 | **templates/**     | |
+| 404.php     | |
+| archive.php     | |
+| author.php     | |
+| comments.php     | |
+| footer.php     | |
+| front-page.php     | |
+| functions.php     | |
+| header.php     | |
+| home.php     | |
+| index.php     | |
+| page.php     | |
+| screenshot.png     | |
+| search.php     | |
+| sidebar-blog.php     | |
+| sidebar.php     | |
+| single.php     | |
+| style.css     | |
+| woocommerce.php     | |
