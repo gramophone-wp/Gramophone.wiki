@@ -10,10 +10,11 @@ The problem with many starter themes is that their developers impose design deci
 
 ## Architecture
 
-- **admin/**
-- **config/**
-- **formats/**
-- **includes/**
-- **meta/**
-- **static/**
-- **templates/**
+| Folder/File        | Description   |
+| -------------      |:-------------:|
+| **admin/**         | |
+| **config/**        | |
+| **formats/**       | |
+| **includes/**      | |
+| **meta/**          | |
+| **templates/**     | |
