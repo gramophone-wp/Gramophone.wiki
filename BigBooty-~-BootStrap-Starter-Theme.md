@@ -1,1 +1,9 @@
-Welcome to the BigBooty wiki!
+<img src="https://github.com/pjhampton/BigBooty/blob/master/static/images/logos/banner.png" alt="bigbooty theme">
+
+## Introduction
+
+BigBooty is a WordPress + Bootstrap 3 starter theme. Apart from sporting a crude name, this project aims to be a full-fat theme with everything you need to start building your next WordPress project. This isn't a framework like Genesis or Themify, it's more like [Underscores](http://underscores.me/) or [Bones](http://themble.com/bones/) which are great alternatives you should check out. 
+
+The problem with many starter themes is that their developers impose design decisions on their users, which can leak into their work. This is wrong because everybody is comfortable with different technologies, and todays hot library can be defunct tomorrow. This theme uses HTML, PHP, JavaScript and Plain ol' CSS, leaving you free to integrate your favourite tools.
+
+## 
