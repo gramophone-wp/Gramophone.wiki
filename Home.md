@@ -15,9 +15,11 @@ The problem with many starter themes is that their developers impose design deci
 ## Set up
 
 1. First, download the latest [release](https://github.com/pjhampton/BigBooty/releases)
-2. Unzip the BigBooty zip file into your WordPress installations **./wp-content/themes** directory
+2. Unzip the BigBooty zip file into your WordPress installations `./wp-content/themes` directory
 3. Rename the directory to your desired theme name
 4. Edit the style.css file with your new themes information
+5. Delete the `delete/` directory
+6. If you're **not** using WooCommerce, delete `woocommerce.php` and the `woocommerce/`directory
 5. Get hacking and enjoy...
 
 ## Architecture
