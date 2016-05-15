@@ -1,4 +1,4 @@
-<img src="https://github.com/pjhampton/BigBooty/blob/master/static/images/logos/banner.png" alt="bigbooty theme">
+<img src="http://pjhampton.com/bigbooty/banner.png" alt="bigbooty theme">
 
 ## Introduction
 
