@@ -2,7 +2,7 @@
 
 ## Introduction
 
-BigBooty is a WordPress + Bootstrap 3 starter theme. Apart from sporting a crude name, this project aims to be a full-fat theme with everything you need to start building your next WordPress project. This isn't a framework like Genesis or Themify, it's more like [Underscores](http://underscores.me/) or [Bones](http://themble.com/bones/) which are great alternatives you should check out (if you've got some time). Bootstrap is the worlds most popular front-end framework powering over 7,000,000 sites. Some of it's features include:
+BigBooty is a WordPress & WooCommerce Bootstrap 3 starter theme. Apart from sporting a crude name, this project aims to be a full-fat theme with everything you need to start building your next WordPress project. This isn't a framework like Genesis or Themify, it's more like [Underscores](http://underscores.me/) or [Bones](http://themble.com/bones/) which are great alternatives you should check out (if you've got some time). Bootstrap is the worlds most popular front-end framework powering over 7,000,000 sites. Some of it's features include:
 
 - Rapid Development
 - Reusable HTML & CSS
