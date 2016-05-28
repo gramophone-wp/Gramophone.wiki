@@ -2,7 +2,7 @@
 
 ## Introduction
 
-BigBooty is a WordPress & WooCommerce Bootstrap 3 starter theme. Apart from sporting a crude name, this project aims to be a full-fat theme with everything you need to start building your next WordPress project. This isn't a framework like Genesis or Themify, it's more like [Underscores](http://underscores.me/) or [Bones](http://themble.com/bones/) which are great alternatives you should check out (if you've got some time). Bootstrap is the worlds most popular front-end framework powering over 7,000,000 sites. Some of it's features include:
+BigBooty is a WordPress & WooCommerce Bootstrap 4 starter theme. Apart from sporting a crude name, this project aims to be a full-fat theme with everything you need to start building your next WordPress project. This isn't a framework like Genesis or Themify, it's more like [Underscores](http://underscores.me/) or [Bones](http://themble.com/bones/) which are great alternatives you should check out (if you've got some time). Bootstrap is the worlds most popular front-end framework powering over 7,000,000 sites. Some of it's features include:
 
 - Rapid Development
 - Reusable HTML & CSS
@@ -10,7 +10,7 @@ BigBooty is a WordPress & WooCommerce Bootstrap 3 starter theme. Apart from spor
 - Cross Browser Compatibility
 - Uses some of the latest and best front-end tools
 
-The problem with many starter themes is that their developers impose design decisions on their users, which can leak into their work and the final product. **This is bad** because everybody is comfortable with different technologies, and todays hot library can be defunct and unmaintainable tomorrow. This theme uses HTML, PHP, JavaScript and Plain ol' CSS, leaving you free to integrate your favourite tools and lowers the learning curve for everyone.
+The problem with many starter themes is that their developers impose design decisions on their users, which can leak into their work and the final product. **This is typically bad** because everybody is comfortable with different technologies, and todays hot library can be defunct and unmaintainable tomorrow. This theme uses HTML, PHP, JavaScript and Plain ol' CSS, leaving you free to integrate your favourite tools and lowers the learning curve for everyone.
 
 ## Set up
 
@@ -27,8 +27,6 @@ The problem with many starter themes is that their developers impose design deci
 | Folder/File        | Description   |
 | -------------      |:-------------:|
 | **admin/**         | |
-| **admin/colors/bigbooty.css**         | |
-| **admin/admin/login.css**         | |
 | **config/**        | |
 | **formats/**       | |
 | **includes/**      | |
