@@ -1,6 +1,6 @@
 <img src="http://pjhampton.com/bigbooty/banner.png" alt="bigbooty theme">
 
-## Introduction
+## Introduction 🚀 
 
 BigBooty is a WordPress & WooCommerce Bootstrap 4 starter theme. Apart from sporting a crude name, this project aims to be a full-fat theme with everything you need to start building your next WordPress project. This isn't a framework like Genesis or Themify, it's more like [Underscores](http://underscores.me/) or [Bones](http://themble.com/bones/) which are great alternatives you should check out (if you've got some time). Bootstrap is the worlds most popular front-end framework powering over 7,000,000 sites. Some of it's features include:
 
@@ -12,17 +12,16 @@ BigBooty is a WordPress & WooCommerce Bootstrap 4 starter theme. Apart from spor
 
 The problem with many starter themes is that their developers impose design decisions on their users, which can leak into their work and the final product. **This is typically bad** because everybody is comfortable with different technologies, and todays hot library can be defunct and unmaintainable tomorrow. This theme uses HTML, PHP, JavaScript and Plain ol' CSS, leaving you free to integrate your favourite tools and lowers the learning curve for everyone.
 
-## Set up
+## Setting up 💻 
 
 1. First, download the latest [release](https://github.com/pjhampton/BigBooty/releases)
 2. Unzip the BigBooty zip file into your WordPress installations `./wp-content/themes` directory
 3. Rename the directory to your desired theme name
 4. Edit the style.css file with your new themes information
-5. Delete the `delete/` directory
-6. If you're **not** using WooCommerce, delete `woocommerce.php` and the `woocommerce/`directory
-5. Get hacking and enjoy...
+5. If you're **not** using WooCommerce, delete `woocommerce.php` and the `woocommerce/`directory
+6. Get hacking and enjoy... 🍸 
 
-## Architecture
+## Architecture 🛠 
 
 | Folder/File        | Description   |
 | -------------      |:-------------:|
