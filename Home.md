@@ -10,42 +10,12 @@ Gramophone is a WordPress & WooCommerce Bootstrap 4 starter theme. Apart from sp
 - Cross Browser Compatibility
 - Uses some of the latest and best front-end tools
 
-The problem with many starter themes is that their developers impose design decisions on their users, which can leak into their work and the final product. **This is typically bad** because everybody is comfortable with different technologies, and todays hot library can be defunct and unmaintainable tomorrow. This theme uses HTML, PHP, JavaScript and Plain ol' CSS, leaving you free to integrate your favorite tools and lowers the learning curve for everyone.
+The problem with many starter themes is that their developers impose design decisions on their users, which can leak into their work and the final product. **This is typically bad** because everybody is comfortable with different technologies, and today's hot library can be defunct and unmaintainable tomorrow. This theme uses HTML, PHP, JavaScript and Plain ol' CSS, leaving you free to integrate your favorite tools and lowers the learning curve for everyone.
 
 ## Setting up 💻 
 
 1. First, download the latest [release](https://github.com/pjhampton/Gramophone/releases)
 2. Unzip the Gramophone zip file into your WordPress installations `./wp-content/themes` directory
 3. Rename the directory to your desired theme name
-4. Edit the style.css file with your new themes information
-5. If you're **not** using WooCommerce, delete `woocommerce.php` and the `woocommerce/`directory
-6. Get hacking and enjoy... 🍸 
-
-## Architecture 🛠 
-
-| Folder/File        | Description   |
-| -------------      |:-------------:|
-| **admin/**         | |
-| **config/**        | |
-| **formats/**       | |
-| **includes/**      | |
-| **meta/**          | |
-| **templates/**     | |
-| 404.php     | |
-| archive.php     | |
-| author.php     | |
-| comments.php     | |
-| footer.php     | |
-| front-page.php     | |
-| functions.php     | |
-| header.php     | |
-| home.php     | |
-| index.php     | |
-| page.php     | |
-| screenshot.png     | |
-| search.php     | |
-| sidebar-blog.php     | |
-| sidebar.php     | |
-| single.php     | |
-| style.css     | |
-| woocommerce.php     | |
+4. Edit the style.css file with your new theme's information
+5. Get hacking and enjoy... 🍸 
